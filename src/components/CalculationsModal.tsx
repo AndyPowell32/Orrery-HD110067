@@ -194,12 +194,15 @@ export function CalculationsModal({
 
         {/* Harmonic Audio Note */}
         <div className="mt-8 space-y-3 border-t border-white/10 pt-6 text-sm leading-relaxed text-[#9DA3B4]">
+          <h3 className="font-display text-lg font-semibold tracking-tight text-[#F3EDE0]">
+            Harmonic Tones
+          </h3>
           <p>
-            The musical tones for each planet match the planet&apos;s exact harmonic orbital ratios
-            (1 : 4/3 : 16/9 : 8/3 : 4 : 6, anchored at 220 Hz for planet g), so each planet sounds
-            its own gentle note when crossing the zero line alone and combines into a fuller ringing
-            chord when multiple planets align simultaneously. HD 110067&apos;s 3:2 ratios
-            correspond to perfect fifths and its 4:3 ratios to perfect fourths.
+            The orrery&apos;s musical tones match the planet&apos;s exact harmonic orbital ratios (1
+            : 4/3 : 16/9 : 8/3 : 4 : 6, anchored at 220 Hz for planet g). Each planet sounds its own
+            gentle note when crossing the zero line alone and combines into a fuller ringing chord
+            when multiple planets align. In musical terms, the 3:2 and 4:3 ratios of HD
+            110067&apos;s planets are perfect fifths and perfect fourths.
           </p>
           <p className="text-[#F2DFAA]">Max speed and max volume recommended.</p>
         </div>
