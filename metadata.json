@@ -1,0 +1,6 @@
+{
+  "name": "Orrery - HD 110067",
+  "description": "An interactive 3D brass and obsidian mechanical orrery simulating the six-planet HD 110067 resonant system using a single fixed central shaft and cascaded simple gear chains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
